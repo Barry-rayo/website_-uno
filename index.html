@@ -1,98 +1,274 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Creative Problem Solver | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barry Rayo — AI & Research Specialist</title>
+  <meta name="description" content="Prompt engineering, medical research, data solutions, and AI-assisted creativity for students and professionals.">
+
+  <!-- Favicon: Minimal Brain Icon (Embedded SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+
+  <style>
+    /* ===== Theme Variables ===== */
+    :root {
+      --bg: #ffffff;
+      --text: #2d2d2d;
+      --text-light: #666666;
+      --accent: #5a6b7c;
+      --border: #eaeaea;
+      --shadow: rgba(0, 0, 0, 0.04);
+      --card-bg: #ffffff;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121212;
+      --text: #f0f0f0;
+      --text-light: #b0b0b0;
+      --accent: #8aa0b5;
+      --border: #2d2d2d;
+      --card-bg: #1a1a1a;
+    }
+
+    /* ===== Base Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: -0.5px;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    p, li {
+      margin-bottom: 1rem;
+      color: var(--text-light);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    a:hover {
+      opacity: 0.8;
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      margin-bottom: 2rem;
+      font-weight: 400;
+    }
+
+    .section {
+      margin-bottom: 2.5rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.6rem;
+    }
+
+    .work-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .work-title {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .theme-toggle {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    .theme-toggle:hover {
+      background: var(--border);
+    }
+
+    .pdf-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--accent);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .pdf-button:hover {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1.5rem 1rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+      .footer-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
 </head>
 <body>
-
-  <!-- HEADER -->
   <header>
-    <h1>Creative Problem Solver</h1>
-    <p>Turning messy ideas and data into clear, practical solutions.</p>
-    <a href="#contact" class="btn">Let’s Solve Your Problem</a>
+    <div style="display: flex; justify-content: space-between; align-items: start;">
+      <div>
+        <h1>Barry Rayo</h1>
+        <p class="tagline">AI & Research Specialist</p>
+        <p>Turning complex questions and messy data into clear, actionable solutions—with precision and care.</p>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌓</button>
+    </div>
   </header>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I help individuals and small businesses solve problems using data analysis,
-      research, creative brainstorming, and simple web solutions.
-      My focus is clarity, structure, and results.
-    </p>
-  </section>
+  <main>
+    <section class="section">
+      <h2>About Me</h2>
+      <p>I’m a prompt engineer and medical research student who helps students, creators, and small teams get <strong>accurate, useful results from AI and data</strong>—fast.</p>
+      <p>I don’t just run prompts or clean spreadsheets. I combine <strong>AI efficiency</strong> with <strong>human judgment</strong> to deliver work that’s structured, reliable, and ready to use—whether it’s a literature summary, a custom AI prompt, or a clean Excel dashboard.</p>
+      <p>Self-taught through hands-on practice (Codex, W3Schools) and real academic research. No fluff. Just clarity and results.</p>
+    </section>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <h2>What I Do</h2>
+    <section class="section">
+      <h2>What I Do</h2>
+      <ul>
+        <li><strong>🔍 AI-Powered Prompt Engineering</strong><br>Custom prompts that generate accurate, structured, and usable AI output—for research, writing, ideation, or automation.</li>
+        <li><strong>🧪 Medical & Academic Research Support</strong><br>Literature reviews, study summaries, and evidence synthesis for students, clinicians, or health-focused projects. Clear, cited, and concise.</li>
+        <li><strong>📊 Data & Excel Solutions</strong><br>Data cleaning, analysis, and dashboards in Microsoft Excel or Google Sheets. I make your numbers tell a story—not just sit in cells.</li>
+        <li><strong>💡 Creative Problem Solving & Brainstorming</strong><br>Stuck on an idea? I’ll help you structure your thinking and turn vague concepts into actionable plans—using AI as a thought partner.</li>
+        <li><strong>🌐 Simple Web Solutions</strong><br>Lightweight, responsive websites built with clean HTML/CSS. No bloat. Just fast, functional pages.</li>
+      </ul>
+    </section>
 
-    <div class="service">
-      <h3>🔍 Research & Insight</h3>
-      <p>Market research, competitor analysis, and clear summaries that support better decisions.</p>
-    </div>
+    <section class="section">
+      <h2>Selected Work</h2>
+      <div class="work-item">
+        <div class="work-title">📝 Medical Literature Summary (Portfolio Sample)</div>
+        <p>Synthesized 5 recent studies on sleep and immune function into a clear, citation-ready overview for student use—delivered in 24 hours.</p>
+      </div>
+      <div class="work-item">
+        <div class="work-title">🤖 Custom AI Prompt Pack for Researchers</div>
+        <p>Designed reusable prompts that help users extract accurate, referenced-style answers from AI—reducing hallucination and improving reliability.</p>
+      </div>
+      <div class="work-item">
+        <div class="work-title">📈 Sales Tracker Template (Excel)</div>
+        <p>Built a clean, color-coded Excel dashboard with filters, auto-calculations, and instructions—so a small business could track performance without tech stress.</p>
+      </div>
+      <div class="work-item">
+        <div class="work-title">🌱 Personal Portfolio Website</div>
+        <p>Designed and deployed this responsive site using HTML, CSS, and GitHub Pages—proving that simple can be powerful.</p>
+      </div>
+    </section>
 
-    <div class="service">
-      <h3>📊 Data & Excel Solutions</h3>
-      <p>Data cleaning, analysis, dashboards, and reports that actually make sense.</p>
-    </div>
+    <section class="section">
+      <h2>Tools & Skills</h2>
+      <p><strong>AI & Prompt Engineering:</strong> ChatGPT, Claude, Gemini, Custom Prompt Design<br>
+      <strong>Research:</strong> PubMed, Google Scholar, Critical Appraisal, Academic Writing<br>
+      <strong>Data:</strong> Microsoft Excel (PivotTables, VLOOKUP, Dashboards), Google Sheets<br>
+      <strong>Web:</strong> HTML, CSS, GitHub Pages<br>
+      <strong>Learning:</strong> Codex, W3Schools (self-taught proficiency)</p>
+    </section>
 
-    <div class="service">
-      <h3>💡 Creative Problem Solving</h3>
-      <p>Brainstorming, idea validation, and structured thinking for complex problems.</p>
-    </div>
+    <section class="section">
+      <h2>Let’s Work Together</h2>
+      <p>Need help solving a problem like this? I’m available for custom projects on Fiverr.</p>
+      
+      <!-- PDF Download Button -->
+      <p>
+        <a href="portfolio-samples.pdf" class="pdf-button" download>
+          📄 Download Portfolio Samples (PDF)
+        </a>
+      </p>
 
-    <div class="service">
-      <h3>🌐 Web Development</h3>
-      <p>Simple, clean websites and landing pages using HTML and CSS.</p>
-    </div>
-  </section>
+      <div class="footer-links">
+        <a href="mailto:barryrayo@email.com">📧 Email</a>
+        <a href="https://github.com/barry-rayo" target="_blank">🐙 GitHub</a>
+        <a href="https://www.fiverr.com/YOUR_USERNAME" target="_blank">💼 Fiverr</a>
+      </div>
+    </section>
+  </main>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <h2>Selected Work</h2>
+  <script>
+    // Dark Mode Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
 
-    <div class="project">
-      <h3>Sales Data Analysis Case Study</h3>
-      <p>Cleaned and analyzed sales data to identify trends and recommendations.</p>
-    </div>
+    // Detect system preference
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const savedTheme = localStorage.getItem('theme');
 
-    <div class="project">
-      <h3>Market Research Report</h3>
-      <p>Researched and summarized market opportunities for an online business.</p>
-    </div>
-
-    <div class="project">
-      <h3>Portfolio Website</h3>
-      <p>Designed and built a responsive personal portfolio using HTML and CSS.</p>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section id="tools">
-    <h2>Tools & Skills</h2>
-    <ul>
-      <li>Excel / Google Sheets</li>
-      <li>Google Docs & PowerPoint</li>
-      <li>HTML5 & CSS3</li>
-      <li>GitHub</li>
-      <li>Notion</li>
-    </ul>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: yourname@email.com</p>
-    <p>GitHub: github.com/yourusername</p>
-    <p>Fiverr: fiverr.com/yourusername</p>
-  </section>
-
-  <footer>
-    <p>© 2026 Creative Problem Solver</p>
-  </footer>
-
+    if (savedTheme) {
+      html.setAttribute('data-theme', savedTheme);
+    } else if (prefersDark) {
+      html.setAttribute('data-theme', 'dark');
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+  </script>
 </body>
 </html>
