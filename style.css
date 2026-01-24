@@ -1,61 +1,112 @@
-body {
-  font-family: Arial, Helvetica, sans-serif;
+/* RESET */
+* {
   margin: 0;
   padding: 0;
-  line-height: 1.6;
-  background: #f4f4f4;
-  color: #333;
+  box-sizing: border-box;
 }
 
+/* BASE */
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #fafafa;
+  color: #1f1f1f;
+  line-height: 1.7;
+}
+
+/* HEADER */
 header {
-  background: #111;
-  color: #fff;
-  padding: 60px 20px;
+  background: #ffffff;
+  padding: 80px 20px;
   text-align: center;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 header h1 {
-  font-size: 2.5rem;
-  margin-bottom: 10px;
+  font-size: 2.8rem;
+  font-weight: 600;
+  letter-spacing: -1px;
 }
 
+header p {
+  margin-top: 15px;
+  color: #555;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* BUTTON */
 .btn {
   display: inline-block;
-  margin-top: 20px;
-  padding: 12px 25px;
-  background: #ff9800;
-  color: #000;
+  margin-top: 30px;
+  padding: 12px 28px;
+  border: 1px solid #1f1f1f;
+  background: transparent;
+  color: #1f1f1f;
   text-decoration: none;
-  font-weight: bold;
-  border-radius: 5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
+.btn:hover {
+  background: #1f1f1f;
+  color: #ffffff;
+}
+
+/* SECTIONS */
 section {
-  padding: 40px 20px;
+  padding: 70px 20px;
   max-width: 900px;
   margin: auto;
 }
 
 h2 {
-  border-bottom: 2px solid #ff9800;
-  padding-bottom: 5px;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  font-weight: 500;
 }
 
-.service, .project {
-  background: #fff;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 5px;
+/* SERVICES & PROJECTS */
+.service,
+.project {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 1px solid #eaeaea;
 }
 
+/* TEXT */
+p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+strong {
+  color: #000;
+}
+
+/* LIST */
 ul {
-  list-style-type: square;
-  padding-left: 20px;
+  list-style: none;
 }
 
+ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* CTA */
+#cta {
+  text-align: center;
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* FOOTER */
 footer {
   text-align: center;
-  padding: 20px;
-  background: #222;
-  color: #fff;
+  padding: 40px 20px;
+  color: #777;
+  font-size: 0.9rem;
 }
